@@ -1,3 +1,13 @@
+ .profile-image {
+  display: block;
+  width: 100%;
+  max-width: 560px;
+  height: auto;
+  margin: 24px auto 0;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
 .counter {
   font-size: 16px;
   padding: 5px 10px;
