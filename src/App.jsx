@@ -1,23 +1,22 @@
-import Header from "./components/Header.jsx";
-import Footer from "./components/Footer.jsx";
-import Food from "./components/Food.jsx";
-import Card from "./components/Card.jsx";
-import InterestCard from "./components/InterestCard.jsx";
-import AboutMeCard from "./components/AboutMeCard.jsx";
+import { HashRouter, Routes, Route } from 'react-router-dom'
+import Header from './components/Header'
+import Home from './pages/Home'
+import About from './pages/About'
+import Work from './pages/Work'
+import Resume from './pages/Resume'
 
 function App() {
   return (
-    <div>
+    <HashRouter>
       <Header />
-      <main>
-        <h2>Welcome to my website!</h2>
-        <Food />
-        <InterestCard />
-        <AboutMeCard />
-      </main>
-      <Footer />
-    </div>
-  );
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/about" element={<About />} />
+        <Route path="/work" element={<Work />} />
+        <Route path="/resume" element={<Resume />} />
+      </Routes>
+    </HashRouter>
+  )
 }
 
-export default App;
+export default App
