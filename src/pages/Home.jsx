@@ -1,13 +1,15 @@
 function Home() {
   return (
-    <div className="p-8">
+    <div className="flex flex-col items-center gap-8 p-8 sm:flex-row sm:text-left">
       <img
         src={`${import.meta.env.BASE_URL}images/me.jpg`}
         alt="Danny Ma"
-        className="w-40 rounded-full"
+        className="h-40 w-40 rounded-full object-cover"
       />
-      <h1 className="text-5xl font-bold">Danny Ma</h1>
-      <p className="text-xl">i love cooking</p>
+      <div>
+        <h1 className="text-5xl font-bold">Danny Ma</h1>
+        <p className="mt-2 text-xl">i love cooking!</p>
+      </div>
     </div>
   )
 }
