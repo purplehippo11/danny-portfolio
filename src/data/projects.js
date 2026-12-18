@@ -7,7 +7,7 @@ const projects = [
     date: "Mar 7, 2026",
     description: "This was one of my first coding projects. I’m proud of how much time I spent on the design. I really wanted it to feel like a retro arcade game, and I’m happy with how it turned out.",
     image: `${base}images/block-breakers.jpg`,
-    link: ""
+    link: "https://purplehippo11.github.io/block-breakers/"
   },
   {
     id: 2,
@@ -15,7 +15,7 @@ const projects = [
     date: "",
     description: "I took more creative liberty with this project, especially with the sound effects and car designs. I still found myself going for a retro, pixelated look.",
     image: `${base}images/heli-crossing.jpg`,
-    link: ""
+    link: "https://purplehippo11.github.io/heli-crossing/"
   },
   {
     id: 3,
